@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://productivitykits.eu/sitemap.xml
+Disallow: /
